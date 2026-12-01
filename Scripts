@@ -38,7 +38,7 @@ Tab:CreateSection("Doors")
 Tab:CreateButton({
    Name = "MSPaint (Has a Key System)",
    Callback = function()
-    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/002c19202c9946e6047b0c6e0ad51f84.lua"))()
+    loadstring(game:HttpGet("https://www.mspaint.cc/loader.luau"))()
    end,
 })
 
@@ -246,7 +246,7 @@ Tab:CreateButton({
 Tab:CreateButton({
    Name = "MSPaint (Has a Key System)",
    Callback = function()
-    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/002c19202c9946e6047b0c6e0ad51f84.lua"))()
+    loadstring(game:HttpGet("https://www.mspaint.cc/loader.luau"))()
    end,
 })
 
@@ -434,7 +434,7 @@ Tab:CreateButton({
 Tab:CreateButton({
    Name = "MSPaint (Has a Key System)",
    Callback = function()
-    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/002c19202c9946e6047b0c6e0ad51f84.lua"))()
+    loadstring(game:HttpGet("https://www.mspaint.cc/loader.luau"))()
    end,
 })
 
@@ -521,7 +521,7 @@ Tab:CreateButton({
 Tab:CreateButton({
    Name = "MSPaint (Has a Key System)",
    Callback = function()
-    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/002c19202c9946e6047b0c6e0ad51f84.lua"))()
+    loadstring(game:HttpGet("https://www.mspaint.cc/loader.luau"))()
    end,
 })
 
@@ -682,7 +682,7 @@ Tab:CreateSection("Shrimp Game")
 Tab:CreateButton({
    Name = "MSPaint (Has a Key System)",
    Callback = function()
-    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/002c19202c9946e6047b0c6e0ad51f84.lua"))()
+    loadstring(game:HttpGet("https://www.mspaint.cc/loader.luau"))()
    end,
 })
 
